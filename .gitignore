@@ -1,0 +1,33 @@
+# Credentials — never commit
+.env
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Generated databases
+*.sqlite3
+*.db
+
+# Generated pipeline outputs (re-created by python -m src.pipeline)
+data/raw/fetch_logs/
+data/processed/*.csv
+!data/processed/.gitkeep
+!data/processed/powerbi/*.csv
+reports/DATA_QUALITY_REPORT.md
+
+# Generated exports (re-created by python -m src.excel_export)
+excel/MSME_CreditLens_Analysis.xlsx
+
+# Power BI binary (large; push screenshots instead)
+powerbi/*.pbix
+
+# IDE and OS
+.pytest_cache/
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store

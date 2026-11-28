@@ -1,0 +1,106 @@
+// =====================================================================
+// MSME CreditLens — DAX Measures
+// Add via: right-click table in Fields pane → New Measure → paste block
+// Convention: all aggregates are explicit (no implicit auto-sum)
+// =====================================================================
+
+// ========== CGTMSE: Core ==========
+
+Total Guarantee Cases :=
+    SUM ( fact_cgtmse_state_cumulative[guarantees_count] )
+
+Total Guarantee Amount (Cr) :=
+    SUM ( fact_cgtmse_state_cumulative[amount_approved_cr] )
+
+Average Amount per Case (Cr) :=
+    DIVIDE (
+        [Total Guarantee Amount (Cr)],
+        [Total Guarantee Cases]
+    )
+
+Total Guarantee Amount (Lakh) :=
+    [Total Guarantee Amount (Cr)] * 100
+
+Verified States Count :=
+    CALCULATE (
+        DISTINCTCOUNT ( fact_cgtmse_state_cumulative[state_code] ),
+        NOT ISBLANK ( fact_cgtmse_state_cumulative[amount_approved_cr] )
+    )
+
+// ========== Share and rank ==========
+
+State Share of Amount % :=
+    DIVIDE (
+        [Total Guarantee Amount (Cr)],
+        CALCULATE (
+            [Total Guarantee Amount (Cr)],
+            ALL ( dim_state[state_code] )
+        )
+    ) * 100
+
+State Rank by Amount :=
+    IF (
+        HASONEVALUE ( dim_state[state_name] ),
+        RANKX (
+            ALL ( dim_state[state_name] ),
+            [Total Guarantee Amount (Cr)],
+            ,
+            DESC,
+            DENSE
+        )
+    )
+
+Top 5 Concentration % :=
+VAR TopStates =
+    TOPN ( 5, ALL ( dim_state[state_code] ), [Total Guarantee Amount (Cr)], DESC )
+VAR TopAmount =
+    CALCULATE ( [Total Guarantee Amount (Cr)], TopStates )
+VAR AllAmount =
+    CALCULATE ( [Total Guarantee Amount (Cr)], ALL ( dim_state ) )
+RETURN
+    DIVIDE ( TopAmount, AllAmount ) * 100
+
+// ========== Snapshot comparison ==========
+
+Amount at 2023-11-30 (Cr) :=
+    CALCULATE (
+        [Total Guarantee Amount (Cr)],
+        fact_cgtmse_state_cumulative[data_as_of] = DATE ( 2023, 11, 30 )
+    )
+
+Amount at Latest Snapshot (Cr) :=
+VAR LatestDate =
+    CALCULATE (
+        MAX ( fact_cgtmse_state_cumulative[data_as_of] ),
+        fact_cgtmse_state_cumulative[data_as_of] <> DATE ( 2023, 11, 30 )
+    )
+RETURN
+    CALCULATE (
+        [Total Guarantee Amount (Cr)],
+        fact_cgtmse_state_cumulative[data_as_of] = LatestDate
+    )
+
+Snapshot Growth % :=
+    DIVIDE (
+        [Amount at Latest Snapshot (Cr)] - [Amount at 2023-11-30 (Cr)],
+        [Amount at 2023-11-30 (Cr)]
+    ) * 100
+
+// ========== ECLGS ==========
+
+ECLGS Total Guarantees :=
+    SUM ( fact_eclgs_scheme_snapshot[total_guarantees_issued] )
+
+ECLGS Total Amount (Cr) :=
+    SUM ( fact_eclgs_scheme_snapshot[total_amount_cr] )
+
+ECLGS MSME Share - Amount % :=
+    DIVIDE (
+        SUM ( fact_eclgs_scheme_snapshot[msme_amount_cr] ),
+        [ECLGS Total Amount (Cr)]
+    ) * 100
+
+// ========== Helpers ==========
+
+Data As Of (Latest) :=
+    MAX ( fact_cgtmse_state_cumulative[data_as_of] )

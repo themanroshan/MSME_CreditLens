@@ -1,0 +1,5 @@
+scheme_version,as_of_date,total_guarantees_issued,total_amount_cr,msme_guarantees_issued,msme_amount_cr,source,source_url,notes
+ECLGS 1.0 and 1.0 Extension,2023-03-31,11934963,277009.25,11364507,218440.16,verified_dfs,https://www.financialservices.gov.in/eclgs,End of scheme
+ECLGS Total 1.0-4.0,2023-03-31,11952715,368000,11300000,241000,verified_pib,https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2306876,Aggregate end of scheme
+ECLGS 5.0,2026-08-20,673979,250024,,,verified_pib,https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2306876,MSMEs 97.3% by count / 80.79% by amount
+ECLGS Total 1.0-4.0,2023-01-31,11900000,361000,,239147.53,verified_pib,https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1906553,MSME share 66.16% by amount
