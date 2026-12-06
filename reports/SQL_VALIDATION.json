@@ -1,0 +1,147 @@
+{
+  "queries_passed": 35,
+  "applications": 7500,
+  "python_sql_totals_match": true,
+  "results": [
+    {
+      "query": 1,
+      "result_rows": 10
+    },
+    {
+      "query": 2,
+      "result_rows": 5
+    },
+    {
+      "query": 3,
+      "result_rows": 6
+    },
+    {
+      "query": 4,
+      "result_rows": 31
+    },
+    {
+      "query": 5,
+      "result_rows": 4
+    },
+    {
+      "query": 6,
+      "result_rows": 4
+    },
+    {
+      "query": 7,
+      "result_rows": 1
+    },
+    {
+      "query": 8,
+      "result_rows": 9
+    },
+    {
+      "query": 9,
+      "result_rows": 1
+    },
+    {
+      "query": 10,
+      "result_rows": 0
+    },
+    {
+      "query": 11,
+      "result_rows": 1
+    },
+    {
+      "query": 12,
+      "result_rows": 5
+    },
+    {
+      "query": 13,
+      "result_rows": 5
+    },
+    {
+      "query": 14,
+      "result_rows": 4
+    },
+    {
+      "query": 15,
+      "result_rows": 6
+    },
+    {
+      "query": 16,
+      "result_rows": 8
+    },
+    {
+      "query": 17,
+      "result_rows": 24
+    },
+    {
+      "query": 18,
+      "result_rows": 1
+    },
+    {
+      "query": 19,
+      "result_rows": 6
+    },
+    {
+      "query": 20,
+      "result_rows": 2
+    },
+    {
+      "query": 21,
+      "result_rows": 4
+    },
+    {
+      "query": 22,
+      "result_rows": 6
+    },
+    {
+      "query": 23,
+      "result_rows": 5
+    },
+    {
+      "query": 24,
+      "result_rows": 5
+    },
+    {
+      "query": 25,
+      "result_rows": 1
+    },
+    {
+      "query": 26,
+      "result_rows": 1
+    },
+    {
+      "query": 27,
+      "result_rows": 2
+    },
+    {
+      "query": 28,
+      "result_rows": 4
+    },
+    {
+      "query": 29,
+      "result_rows": 24
+    },
+    {
+      "query": 30,
+      "result_rows": 2
+    },
+    {
+      "query": 31,
+      "result_rows": 1
+    },
+    {
+      "query": 32,
+      "result_rows": 96
+    },
+    {
+      "query": 33,
+      "result_rows": 5
+    },
+    {
+      "query": 34,
+      "result_rows": 0
+    },
+    {
+      "query": 35,
+      "result_rows": 362
+    }
+  ]
+}

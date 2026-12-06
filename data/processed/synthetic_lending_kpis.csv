@@ -1,0 +1,10 @@
+kpi,value,definition
+Total applications,7500.0,Count of unique application IDs
+KYC completion rate,0.824,Completed KYC / applications
+Approval rate,0.4808,Approved applications / applications
+Disbursement rate,0.4325333333333333,Disbursed applications / applications
+Total disbursed loan amount,2857181000.0,Sum for disbursed applications; not revenue
+Outstanding principal,2674871410.0,Sum for disbursed applications
+Collection efficiency,0.9574429792083524,Repayment received / repayment due
+30+ DPD rate,0.07367447595561036,30+ DPD disbursed loans / disbursed loans
+90+ DPD rate,0.02219482120838471,90+ DPD disbursed loans / disbursed loans

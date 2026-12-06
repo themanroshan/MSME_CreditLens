@@ -1,0 +1,5 @@
+source_id,source_file,source_url,retrieved_on,data_as_of,reporting_basis,notes
+17,cgtmse_state_cumulative_asof_2026-11.csv,https://dashboard.msme.gov.in/cgtmse.aspx,2025-07-14,2025-07-14,CUMULATIVE,Transcribed from MSME Dashboard CGTMSE page (overall CGS I+II+III)
+18,cgtmse_state_asof_2023-11-30.csv,https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1986183,2026-11-27,2023-11-30,CUMULATIVE,PIB press release Annexure-I
+19,cgtmse_annual_india_totals.csv,https://www.pib.gov.in/,2026-11-27,,ANNUAL,PIB press releases — India-level totals
+20,eclgs_scheme_snapshot.csv,https://www.financialservices.gov.in/eclgs,2026-11-27,,SNAPSHOT,DFS ECLGS page + PIB written answers

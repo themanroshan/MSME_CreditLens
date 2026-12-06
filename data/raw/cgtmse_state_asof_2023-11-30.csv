@@ -1,0 +1,10 @@
+state_name,guarantees_count,amount_approved_cr,source,source_url,retrieved_on,as_of_date
+PUNJAB,245050,18246,verified_pib,https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1986183,2026-11-27,2023-11-30
+RAJASTHAN,354015,22658,verified_pib,https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1986183,2026-11-27,2023-11-30
+SIKKIM,5169,309,verified_pib,https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1986183,2026-11-27,2023-11-30
+TAMIL NADU,667115,42270,verified_pib,https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1986183,2026-11-27,2023-11-30
+MIZORAM,8394,454,verified_pib,https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1986183,2026-11-27,2023-11-30
+TRIPURA,24495,1060,verified_pib,https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1986183,2026-11-27,2023-11-30
+MAHARASHTRA,,62807,verified_pib_partial,https://www.thestatesman.com/business/govt-approved-credit-guarantee-to-nearly-80-lakh-msmes-1503250024.html,2026-11-27,2023-11-30
+UTTAR PRADESH,,52998,verified_pib_partial,https://www.thestatesman.com/business/govt-approved-credit-guarantee-to-nearly-80-lakh-msmes-1503250024.html,2026-11-27,2023-11-30
+GUJARAT,,42162,verified_pib_partial,https://www.thestatesman.com/business/govt-approved-credit-guarantee-to-nearly-80-lakh-msmes-1503250024.html,2026-11-27,2023-11-30

@@ -1,0 +1,5 @@
+scheme_id,scheme_code,scheme_name,operator,launched_on,closed_on
+17,CGTMSE,Credit Guarantee Scheme for Micro and Small Enterprises,CGTMSE Trust / SIDBI,2000-08-30,
+18,ECLGS_1_0,Emergency Credit Line Guarantee Scheme 1.0 (incl. Extension),NCGTC / DFS,2020-05-23,2023-03-31
+19,ECLGS_1_TO_4,Emergency Credit Line Guarantee Scheme (aggregate 1.0 - 4.0),NCGTC / DFS,2020-05-23,2023-03-31
+20,ECLGS_5_0,Emergency Credit Line Guarantee Scheme 5.0,NCGTC / DFS,2026-05-05,
